@@ -8,49 +8,78 @@
       content="Entre no RESUME.md para criar e personalizar seus currículos."
     />
     <title>Entrar | RESUME.md</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=6" />
   </head>
 
   <body>
-    <header>
-      <p><a href="index.html">RESUME.md</a></p>
-      <nav aria-label="Navegação principal">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="RESUME.md, página inicial">
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <span>RESUME<span class="brand-dot">.md</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Navegação principal">
         <a href="index.html">Início</a>
         <a href="cadastro.html">Criar conta</a>
       </nav>
     </header>
 
-    <main>
-      <h1>Entrar</h1>
-      <form id="login-form">
+    <main class="auth-layout section-shell">
+      <section class="auth-copy" aria-labelledby="login-heading">
+        <p class="eyebrow">Seu próximo capítulo começa aqui</p>
+        <h1 id="login-heading">Bom ter você<br /><span>de volta.</span></h1>
         <p>
-          <label for="login-email">E-mail</label>
-          <input
-            id="login-email"
-            name="email"
-            type="email"
-            autocomplete="username"
-            required
-          />
+          Acesse seu espaço e continue construindo um currículo que acompanha
+          suas ambições.
         </p>
-        <p>
-          <label for="login-password">Senha</label>
-          <input
-            id="login-password"
-            name="password"
-            type="password"
-            autocomplete="current-password"
-            required
-          />
+      </section>
+      <section class="auth-form-panel" aria-labelledby="login-form-heading">
+        <h2 id="login-form-heading">Entrar na sua conta</h2>
+        <form id="login-form" class="form-stack">
+          <p>
+            <label for="login-email">E-mail</label>
+            <input
+              id="login-email"
+              name="email"
+              type="email"
+              autocomplete="username"
+              placeholder="voce@exemplo.com"
+              required
+            />
+          </p>
+          <p>
+            <label for="login-password">Senha</label>
+            <input
+              id="login-password"
+              name="password"
+              type="password"
+              autocomplete="current-password"
+              placeholder="Sua senha"
+              required
+            />
+          </p>
+          <button class="button button-primary" type="button">
+            Entrar <span aria-hidden="true">↗</span>
+          </button>
+        </form>
+        <p class="auth-switch">
+          Ainda não tem uma conta? <a href="cadastro.html">Criar conta</a>
         </p>
-        <button type="button">Entrar</button>
-      </form>
-      <p>Não tem uma conta? <a href="cadastro.html">Cadastre-se</a>.</p>
+      </section>
     </main>
 
-    <footer>
-      <p><strong>RESUME.md</strong></p>
+    <footer class="site-footer">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <span>RESUME<span class="brand-dot">.md</span></span>
+      </a>
       <p>Seu melhor currículo para cada oportunidade.</p>
-      <nav aria-label="Navegação do rodapé">
+      <nav class="footer-nav" aria-label="Navegação do rodapé">
         <a href="index.html">Início</a>
       </nav>
     </footer>

@@ -8,7 +8,115 @@
       content="Gerencie os usuários cadastrados no RESUME.md."
     />
     <title>Admin | RESUME.md</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=6" />
   </head>
 
-  <body></body>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="RESUME.md, página inicial">
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <span>RESUME<span class="brand-dot">.md</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="index.html">Voltar ao site</a>
+      </nav>
+    </header>
+
+    <main class="admin-page section-shell">
+      <div class="admin-heading">
+        <p class="eyebrow">ÁREA ADMINISTRATIVA</p>
+        <h1>Usuários</h1>
+        <p>Cadastre e consulte os usuários registrados.</p>
+      </div>
+
+      <form id="user-form" class="admin-form">
+        <div class="admin-field">
+          <label for="user-name">Nome do usuário</label>
+          <input
+            id="user-name"
+            name="userName"
+            type="text"
+            autocomplete="name"
+            required
+          />
+        </div>
+        <div class="admin-field">
+          <label for="user-email">E-mail</label>
+          <input
+            id="user-email"
+            name="userEmail"
+            type="email"
+            autocomplete="email"
+            required
+          />
+        </div>
+        <div class="admin-actions">
+          <button class="button button-primary" type="button">Cadastrar</button>
+          <button class="button button-outline" type="reset">
+            Limpar campos
+          </button>
+        </div>
+      </form>
+
+      <section class="admin-results" aria-labelledby="user-list-heading">
+        <div class="admin-list-heading">
+          <div>
+            <p class="eyebrow">REGISTROS LOCAIS</p>
+            <h2 id="user-list-heading">Lista de usuários</h2>
+          </div>
+          <button class="button button-danger" type="button">
+            Excluir todos
+          </button>
+        </div>
+        <form id="user-search" class="search-form" role="search">
+          <label class="visually-hidden" for="user-query"
+            >Pesquisar por nome ou e-mail</label
+          >
+          <input
+            id="user-query"
+            name="query"
+            type="search"
+            placeholder="Pesquisar por nome ou e-mail"
+          />
+          <button class="button button-dark" type="button">
+            Pesquisar <span aria-hidden="true">⌕</span>
+          </button>
+        </form>
+        <p class="empty-state" id="user-empty">Nenhum usuário cadastrado.</p>
+        <ul
+          id="user-list"
+          class="user-list"
+          aria-live="polite"
+          aria-relevant="additions removals"
+        ></ul>
+        <template id="user-list-item">
+          <li class="user-row">
+            <span data-user-name></span>
+            <span data-user-email></span>
+            <time data-user-date></time>
+            <button class="button button-danger" type="button">
+              Excluir usuário
+            </button>
+          </li>
+        </template>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <span>RESUME<span class="brand-dot">.md</span></span>
+      </a>
+      <p>Seu melhor currículo para cada oportunidade.</p>
+      <nav class="footer-nav" aria-label="Navegação do rodapé">
+        <a href="index.html">Início</a>
+      </nav>
+    </footer>
+  </body>
 </html>

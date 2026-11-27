@@ -5,74 +5,113 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Crie sua conta no RESUME.md." />
     <title>Criar conta | RESUME.md</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=6" />
   </head>
 
   <body>
-    <header>
-      <p><a href="index.html">RESUME.md</a></p>
-      <nav aria-label="Navegação principal">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="RESUME.md, página inicial">
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <span>RESUME<span class="brand-dot">.md</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Navegação principal">
         <a href="index.html">Início</a>
         <a href="login.html">Entrar</a>
       </nav>
     </header>
 
-    <main>
-      <h1>Criar conta</h1>
-      <form id="registration-form" action="login.html" method="get">
+    <main class="auth-layout auth-layout-register section-shell">
+      <section class="auth-copy" aria-labelledby="register-heading">
+        <p class="eyebrow">A próxima oportunidade não espera</p>
+        <h1 id="register-heading">
+          Seu talento.<br /><span>Bem apresentado.</span>
+        </h1>
         <p>
-          <label for="first-name">Primeiro nome</label>
-          <input
-            id="first-name"
-            type="text"
-            autocomplete="given-name"
-            required
-          />
+          Crie sua conta e comece com uma base que pode evoluir junto com a sua
+          carreira.
         </p>
-        <p>
-          <label for="last-name">Último nome</label>
-          <input
-            id="last-name"
-            type="text"
-            autocomplete="family-name"
-            required
-          />
+      </section>
+      <section class="auth-form-panel" aria-labelledby="register-form-heading">
+        <h2 id="register-form-heading">Criar sua conta</h2>
+        <form
+          id="registration-form"
+          class="form-stack"
+          action="login.html"
+          method="get"
+        >
+          <p>
+            <label for="first-name">Primeiro nome</label>
+            <input
+              id="first-name"
+              type="text"
+              autocomplete="given-name"
+              placeholder="Seu primeiro nome"
+              required
+            />
+          </p>
+          <p>
+            <label for="last-name">Último nome</label>
+            <input
+              id="last-name"
+              type="text"
+              autocomplete="family-name"
+              placeholder="Seu último nome"
+              required
+            />
+          </p>
+          <p>
+            <label for="registration-email">E-mail</label>
+            <input
+              id="registration-email"
+              type="email"
+              autocomplete="email"
+              placeholder="voce@exemplo.com"
+              required
+            />
+          </p>
+          <p>
+            <label for="registration-password">Senha</label>
+            <input
+              id="registration-password"
+              type="password"
+              autocomplete="new-password"
+              placeholder="Crie uma senha"
+              required
+            />
+          </p>
+          <p>
+            <label for="password-confirmation">Confirmação da senha</label>
+            <input
+              id="password-confirmation"
+              type="password"
+              autocomplete="new-password"
+              placeholder="Repita sua senha"
+              required
+            />
+          </p>
+          <button class="button button-primary" type="submit">
+            Cadastrar <span aria-hidden="true">↗</span>
+          </button>
+        </form>
+        <p class="auth-switch">
+          Já tem uma conta? <a href="login.html">Entrar</a>
         </p>
-        <p>
-          <label for="registration-email">E-mail</label>
-          <input
-            id="registration-email"
-            type="email"
-            autocomplete="email"
-            required
-          />
-        </p>
-        <p>
-          <label for="registration-password">Senha</label>
-          <input
-            id="registration-password"
-            type="password"
-            autocomplete="new-password"
-            required
-          />
-        </p>
-        <p>
-          <label for="password-confirmation">Confirmação da senha</label>
-          <input
-            id="password-confirmation"
-            type="password"
-            autocomplete="new-password"
-            required
-          />
-        </p>
-        <button type="submit">Cadastrar e ir para login</button>
-      </form>
-      <p>Já tem uma conta? <a href="login.html">Entrar</a>.</p>
+      </section>
     </main>
 
-    <footer>
-      <p><strong>RESUME.md</strong></p>
+    <footer class="site-footer">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <span>RESUME<span class="brand-dot">.md</span></span>
+      </a>
       <p>Seu melhor currículo para cada oportunidade.</p>
-      <nav aria-label="Navegação do rodapé">
+      <nav class="footer-nav" aria-label="Navegação do rodapé">
         <a href="index.html">Início</a>
       </nav>
     </footer>

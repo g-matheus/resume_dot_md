@@ -8,25 +8,40 @@
       content="Crie currículos personalizados para cada vaga e aumente suas chances de contratação com PDFs claros para recrutadores e IAs de RH."
     />
     <title>RESUME.md | Seu melhor currículo para cada oportunidade</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=6" />
   </head>
 
   <body>
-    <header>
-      <p><a href="#inicio">RESUME.md</a></p>
-      <nav aria-label="Navegação principal">
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="RESUME.md, página inicial">
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <span>RESUME<span class="brand-dot">.md</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Navegação principal">
         <a href="#inicio">Início</a>
         <a href="#como-funciona">Como funciona</a>
         <a href="#para-quem">Para quem é</a>
         <a href="#duvidas">Dúvidas</a>
+        <a class="nav-signup" href="cadastro.html">Cadastrar</a>
         <a href="login.html">Entrar</a>
         <a href="admin.html">Admin</a>
       </nav>
     </header>
 
     <main>
-      <section id="inicio" aria-labelledby="titulo-principal">
+      <section
+        id="inicio"
+        class="hero section-shell"
+        aria-labelledby="tituloprincipal"
+      >
         <p>Seu próximo currículo começa no Markdown (.md)</p>
-        <h1 id="titulo-principal">
+        <h1 id="tituloprincipal">
           Do seu arquivo canônico ao PDF certo para cada vaga.
         </h1>
         <p>
@@ -34,15 +49,18 @@
           <code>.md</code>. Gere versões personalizadas para cada oportunidade e
           baixe um PDF claro para recrutadores humanos e IAs de RH.
         </p>
-        <p>
-          <a href="login.html">Criar meu currículo</a>
+        <p class="hero-actions">
+          <a href="cadastro.html">Criar meu currículo</a>
           <a href="#como-funciona">Entender como funciona</a>
         </p>
       </section>
 
-      <section id="como-funciona" aria-labelledby="titulo-como-funciona">
-        <h2 id="titulo-como-funciona">Como funciona</h2>
-        <p>
+      <section
+        id="como-funciona"
+        class="workflow-section section-shell"
+        aria-labelledby="titulo-como-funciona"
+      >
+        <p id="titulo-como-funciona">
           Você mantém o conteúdo, o RESUME.md ajuda a destacar o que importa
           para cada vaga.
         </p>
@@ -57,7 +75,7 @@
           </p>
         </aside>
 
-        <ol>
+        <ol class="process-list">
           <li>
             <h3>1. Guarde tudo em um só lugar</h3>
             <p>
@@ -90,7 +108,7 @@
           </li>
         </ol>
 
-        <h2>A estrutura que organiza seu currículo</h2>
+        <h3>A estrutura que organiza seu currículo</h3>
         <p>
           Use a estrutura simples do Markdown e 3 tipos de tags para adicionar
           contexto ao seu conteúdo.
@@ -138,7 +156,11 @@
         </dl>
       </section>
 
-      <section id="para-quem" aria-labelledby="titulo-para-quem">
+      <section
+        id="para-quem"
+        class="audience-section section-shell"
+        aria-labelledby="titulo-para-quem"
+      >
         <h2 id="titulo-para-quem">
           Mais contexto para a IA. Mais clareza para o recrutador.
         </h2>
@@ -169,7 +191,11 @@
         </div>
       </section>
 
-      <section id="curriculo-canonico" aria-labelledby="titulo-canonico">
+      <section
+        id="curriculo-canonico"
+        class="canonical-section"
+        aria-labelledby="titulo-canonico"
+      >
         <p>Uma fonte de verdade para todas as suas candidaturas</p>
         <h2 id="titulo-canonico">
           Atualize uma vez. Aumente sua relevância em cada vaga.
@@ -194,10 +220,14 @@
             sistemas de recrutamento.
           </li>
         </ol>
-        <a href="login.html">Entrar e criar minha primeira versão</a>
+        <a href="cadastro.html">Entrar e criar minha primeira versão</a>
       </section>
 
-      <section id="duvidas" aria-labelledby="titulo-duvidas">
+      <section
+        id="duvidas"
+        class="faq-section section-shell"
+        aria-labelledby="titulo-duvidas"
+      >
         <h2 id="titulo-duvidas">Dúvidas comuns</h2>
         <details>
           <summary>Preciso saber programar?</summary>
@@ -232,7 +262,7 @@
         </details>
       </section>
 
-      <section id="entrar" aria-labelledby="titulo-entrar">
+      <section id="entrar" class="final-cta" aria-labelledby="titulo-entrar">
         <h2 id="titulo-entrar">Pronto para transformar seu currículo?</h2>
         <p>
           Comece pelo arquivo que você já tem. Em poucos passos, ele ganha uma
@@ -242,14 +272,14 @@
           Aumente suas chances de conseguir a vaga certa, sem gastar seu tempo
           precioso modificando seu currículo manualmente para cada vaga.
         </p>
-        <a href="login.html">Começar Agora</a>
+        <a href="cadastro.html">Começar Agora</a>
       </section>
     </main>
 
-    <footer>
+    <footer class="site-footer">
       <p><strong>RESUME.md</strong></p>
       <p>Seu melhor currículo para cada oportunidade.</p>
-      <nav aria-label="Navegação do rodapé">
+      <nav class="footer-nav" aria-label="Navegação do rodapé">
         <a href="#inicio">Início</a>
         <a href="#como-funciona">Como funciona</a>
         <a href="login.html">Entrar</a>
