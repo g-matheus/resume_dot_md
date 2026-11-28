@@ -9,6 +9,10 @@ body {
   font: 18px/1.5 "DM Sans", sans-serif;
 }
 
+img {
+  max-width: 100%;
+}
+
 a {
   color: inherit;
   text-decoration: none;
@@ -126,7 +130,7 @@ input {
 .auth-layout-register,
 .admin-form {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
   gap: 12px;
 }
 
@@ -195,5 +199,350 @@ input {
   .hero h1,
   .auth-copy h1 {
     font-size: 36px;
+  }
+}
+
+.hero > p:first-child,
+.eyebrow {
+  color: #5b52f5;
+  font-family: "Space Mono", monospace;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.hero > p:nth-of-type(2) {
+  max-width: 720px;
+}
+
+.hero h1 {
+  max-width: 900px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.hero-actions a {
+  gap: 8px;
+  background: #fff;
+  color: #282641;
+}
+
+.hero-actions a:first-child {
+  background: #5b52f5;
+  color: #fff;
+}
+
+.hero-actions span,
+.audience-icon {
+  font-family: "Space Mono", monospace;
+  font-weight: 700;
+}
+
+.workflow-section > h2,
+.audience-section > h2,
+.canonical-section h2,
+.faq-section h2,
+.final-cta h2 {
+  font-size: 30px;
+  line-height: 1.2;
+}
+
+.workflow-section aside {
+  padding: 18px 22px;
+  border-left: 4px solid #f4ba45;
+  background: #fff;
+}
+
+.process-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 28px;
+  padding-left: 24px;
+}
+
+.workflow-section pre {
+  overflow-x: auto;
+  padding: 18px;
+  background: #222137;
+  color: #fff;
+  font: 14px/1.7 "Space Mono", monospace;
+}
+
+.workflow-section dl {
+  display: grid;
+  grid-template-columns: minmax(140px, 0.4fr) 1fr;
+  gap: 10px 20px;
+}
+
+.workflow-section dt {
+  font-weight: 700;
+}
+
+.workflow-section dd {
+  margin: 0;
+}
+
+.audience-section > div {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.audience-section article {
+  position: relative;
+  overflow: hidden;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #5b52f5;
+}
+
+.audience-section article img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.audience-icon {
+  display: inline-grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  margin-top: 12px;
+  background: #f4ba45;
+  color: #191833;
+}
+
+.audience-section h3 {
+  font-size: 19px;
+}
+
+.canonical-section {
+  padding: 52px max(5%, calc((100% - 1040px) / 2));
+  background: #222137;
+  color: #fff;
+}
+
+.canonical-section > p:first-child {
+  color: #f4ba45;
+  font-family: "Space Mono", monospace;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.canonical-section li {
+  margin: 10px 0;
+}
+
+.canonical-section > a,
+.final-cta > a {
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.faq-section details {
+  padding: 14px 0;
+  border-bottom: 1px solid #d3d4e0;
+}
+
+.faq-section summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.final-cta {
+  background: #efeeff;
+  text-align: center;
+}
+
+.final-cta p {
+  max-width: 720px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.site-footer {
+  flex-wrap: wrap;
+  background: #222137;
+  color: #fff;
+}
+
+.site-footer p {
+  margin: 4px 0;
+}
+
+.brand-mark {
+  display: inline-grid;
+  width: 32px;
+  height: 32px;
+  place-items: center;
+  background: #f4ba45;
+  color: #191833;
+  font-family: "Space Mono", monospace;
+}
+
+.brand-dot {
+  color: #f4ba45;
+}
+
+.admin-page {
+  min-height: calc(100vh - 150px);
+  padding-top: 36px;
+  padding-bottom: 48px;
+}
+
+.admin-heading {
+  margin-bottom: 24px;
+}
+
+.admin-heading h1,
+.auth-copy h1 {
+  margin-top: 8px;
+}
+
+.admin-form {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: end;
+  margin-bottom: 34px;
+}
+
+.admin-actions {
+  grid-column: 1 / -1;
+}
+
+.button {
+  cursor: pointer;
+}
+
+.button-outline,
+.button-dark {
+  border-color: #d3d4e0;
+  background: #fff;
+  color: #282641;
+}
+
+.button-danger {
+  border-color: #b83e49;
+  background: #fff;
+  color: #a52e38;
+}
+
+.admin-results {
+  padding-top: 20px;
+  border-top: 1px solid #d3d4e0;
+}
+
+.admin-list-heading {
+  justify-content: space-between;
+}
+
+.search-form {
+  margin: 18px 0;
+}
+
+.search-form input {
+  flex: 1 1 250px;
+}
+
+.user-list {
+  display: grid;
+  gap: 10px;
+  padding: 0;
+  list-style: none;
+}
+
+.user-row {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr 1fr auto;
+  align-items: center;
+  gap: 12px;
+}
+
+.user-row [data-user-email],
+.user-row time {
+  overflow-wrap: anywhere;
+  color: #68677d;
+  font-size: 14px;
+}
+
+.empty-state {
+  color: #68677d;
+}
+
+.resume-page {
+  max-width: 820px;
+  padding-top: 48px;
+  padding-bottom: 64px;
+}
+
+.resume-page h1 {
+  margin-bottom: 4px;
+  font-size: 42px;
+}
+
+.resume-contact {
+  padding-bottom: 16px;
+  border-bottom: 2px solid #5b52f5;
+}
+
+.resume-page section {
+  padding-top: 12px;
+}
+
+.resume-page section h2 {
+  font-family: "Space Mono", monospace;
+  font-size: 18px;
+}
+
+.resume-page li {
+  margin: 8px 0;
+}
+
+@media (max-width: 700px) {
+  .process-list,
+  .audience-section > div,
+  .admin-form,
+  .user-row {
+    grid-template-columns: 1fr;
+  }
+
+  .workflow-section dl {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .workflow-section dd {
+    margin-bottom: 8px;
+  }
+
+  .admin-actions {
+    grid-column: auto;
+  }
+
+  .user-row .button {
+    justify-self: start;
+  }
+
+  .workflow-section > h2,
+  .audience-section > h2,
+  .canonical-section h2,
+  .faq-section h2,
+  .final-cta h2 {
+    font-size: 25px;
+  }
+}
+
+@media print {
+  .site-header,
+  .site-footer {
+    display: none;
+  }
+
+  .resume-page {
+    width: 100%;
+    padding: 0;
   }
 }

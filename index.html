@@ -14,7 +14,7 @@
       href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=6" />
+    <link rel="stylesheet" href="styles.css?v=7" />
   </head>
 
   <body>
@@ -50,8 +50,12 @@
           baixe um PDF claro para recrutadores humanos e IAs de RH.
         </p>
         <p class="hero-actions">
-          <a href="cadastro.html">Criar meu currículo</a>
-          <a href="#como-funciona">Entender como funciona</a>
+          <a href="cadastro.html"
+            ><span aria-hidden="true">✦</span> Criar meu currículo</a
+          >
+          <a href="#como-funciona"
+            ><span aria-hidden="true">↘</span> Entender como funciona</a
+          >
         </p>
       </section>
 
@@ -60,10 +64,10 @@
         class="workflow-section section-shell"
         aria-labelledby="titulo-como-funciona"
       >
-        <p id="titulo-como-funciona">
+        <h2 id="titulo-como-funciona">
           Você mantém o conteúdo, o RESUME.md ajuda a destacar o que importa
           para cada vaga.
-        </p>
+        </h2>
 
         <aside>
           <h3>Claro para pessoas. Estruturado para IAs.</h3>
@@ -75,7 +79,7 @@
           </p>
         </aside>
 
-        <ol class="process-list">
+        <ul class="process-list">
           <li>
             <h3>1. Guarde tudo em um só lugar</h3>
             <p>
@@ -106,7 +110,7 @@
               decide e de quem faz a triagem.
             </p>
           </li>
-        </ol>
+        </ul>
 
         <h3>A estrutura que organiza seu currículo</h3>
         <p>
@@ -166,6 +170,14 @@
         </h2>
         <div>
           <article>
+            <img
+              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80"
+              alt="Pessoa trabalhando em um computador com código na tela"
+              width="900"
+              height="600"
+              loading="lazy"
+            />
+            <span class="audience-icon" aria-hidden="true">{ }</span>
             <h3>Se você usa IA para otimizar suas tarefas</h3>
             <p>
               Markdown é simples de ler, editar e passar para uma IA. Explore
@@ -174,6 +186,14 @@
             </p>
           </article>
           <article>
+            <img
+              src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=80"
+              alt="Equipe conversando em uma reunião de trabalho"
+              width="900"
+              height="600"
+              loading="lazy"
+            />
+            <span class="audience-icon" aria-hidden="true">↗</span>
             <h3>Se cada vaga pede um foco diferente</h3>
             <p>
               Mostre liderança em uma candidatura, profundidade técnica em outra
@@ -182,6 +202,14 @@
             </p>
           </article>
           <article>
+            <img
+              src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80"
+              alt="Grupo de pessoas colaborando em uma mesa"
+              width="900"
+              height="600"
+              loading="lazy"
+            />
+            <span class="audience-icon" aria-hidden="true">✓</span>
             <h3>Se você quer falar de impacto</h3>
             <p>
               Gaste menos tempo brigando com formatação e mais tempo deixando
@@ -282,6 +310,7 @@
       <nav class="footer-nav" aria-label="Navegação do rodapé">
         <a href="#inicio">Início</a>
         <a href="#como-funciona">Como funciona</a>
+        <a href="curriculo.html">Currículo</a>
         <a href="login.html">Entrar</a>
       </nav>
     </footer>

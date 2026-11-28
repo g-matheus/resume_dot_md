@@ -1,0 +1,270 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0 16px 32px;
+  background: #e9edf0;
+  color: #202a33;
+  font: 14px/1.42 Arial, Helvetica, sans-serif;
+}
+
+a {
+  color: #245b8f;
+  overflow-wrap: anywhere;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.screen-navigation {
+  display: flex;
+  width: min(100%, 210mm);
+  justify-content: space-between;
+  gap: 16px;
+  margin: 18px auto 10px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.resume {
+  width: min(100%, 210mm);
+  margin: 0 auto;
+}
+
+.resume-sheet {
+  min-height: 297mm;
+  margin-bottom: 18px;
+  padding: 15mm 16mm;
+  background: #fff;
+  box-shadow: 0 2px 14px rgb(26 39 50 / 12%);
+}
+
+.resume-header {
+  padding-bottom: 10px;
+  border-bottom: 2px solid #536474;
+  text-align: center;
+}
+
+.resume-header h1 {
+  margin: 0 0 7px;
+  color: #172633;
+  font-size: 25px;
+  line-height: 1.2;
+}
+
+.contact-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 3px 12px;
+  margin: 0;
+  padding: 0;
+  color: #43515d;
+  font-size: 12px;
+  list-style: none;
+}
+
+.resume-section {
+  margin-top: 15px;
+}
+
+.resume-section h2 {
+  margin: 0 0 8px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #aeb8c0;
+  color: #31485b;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.resume-section > p {
+  margin: 0;
+}
+
+.resume-entry {
+  margin: 0 0 11px;
+  break-inside: avoid;
+}
+
+.entry-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(120px, 180px);
+  align-items: baseline;
+  gap: 2px 12px;
+}
+
+.entry-heading h3 {
+  margin: 0;
+  color: #202a33;
+  font-size: 13px;
+}
+
+.entry-date {
+  justify-self: end;
+  color: #485763;
+  font-size: 11px;
+  text-align: right;
+}
+
+.entry-meta,
+.project-entry .entry-heading p {
+  margin: 1px 0 3px;
+  color: #52616d;
+  font-size: 12px;
+  font-style: italic;
+}
+
+.resume-entry ul {
+  margin: 4px 0 0;
+  padding-left: 18px;
+}
+
+.resume-entry li {
+  margin: 2px 0;
+}
+
+.project-entry > p {
+  margin: 3px 0 0;
+}
+
+.certificate-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 5px 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.certificate-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #e1e5e8;
+}
+
+.certificate-list time {
+  flex: 0 0 auto;
+  color: #52616d;
+  font-size: 11px;
+  text-align: right;
+}
+
+.certificate-date {
+  flex: 0 0 auto;
+  color: #52616d;
+  font-size: 11px;
+  text-align: right;
+}
+
+.language-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+}
+
+.language-list div {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.language-list dd {
+  margin: 0;
+  color: #52616d;
+}
+
+@media (max-width: 700px) {
+  body {
+    padding: 0 10px 20px;
+  }
+
+  .screen-navigation {
+    margin-top: 12px;
+  }
+
+  .resume-sheet {
+    min-height: 0;
+    margin-bottom: 10px;
+    padding: 24px 20px;
+  }
+
+  .resume-header h1 {
+    font-size: 22px;
+  }
+
+  .entry-heading,
+  .certificate-list,
+  .language-list {
+    grid-template-columns: 1fr;
+  }
+
+  .entry-date {
+    justify-self: start;
+    text-align: left;
+  }
+
+  .certificate-list li {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .certificate-list time {
+    text-align: left;
+  }
+
+  .certificate-date {
+    text-align: left;
+  }
+}
+
+@page {
+  size: A4;
+  margin: 0;
+}
+
+@media print {
+  body {
+    padding: 0;
+    background: #fff;
+    font-size: 10pt;
+    line-height: 1.32;
+  }
+
+  .screen-navigation {
+    display: none;
+  }
+
+  .resume {
+    width: 210mm;
+    margin: 0;
+  }
+
+  .resume-sheet {
+    width: 210mm;
+    height: 297mm;
+    min-height: 297mm;
+    margin: 0;
+    padding: 14mm 16mm;
+    box-shadow: none;
+    break-after: page;
+    page-break-after: always;
+  }
+
+  .resume-sheet:last-child {
+    break-after: auto;
+    page-break-after: auto;
+  }
+
+  a {
+    color: inherit;
+  }
+}

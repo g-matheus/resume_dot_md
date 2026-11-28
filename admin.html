@@ -14,7 +14,7 @@
       href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=6" />
+    <link rel="stylesheet" href="styles.css?v=7" />
   </head>
 
   <body>
@@ -57,7 +57,7 @@
           />
         </div>
         <div class="admin-actions">
-          <button class="button button-primary" type="button">Cadastrar</button>
+          <button class="button button-primary" type="submit">Cadastrar</button>
           <button class="button button-outline" type="reset">
             Limpar campos
           </button>
@@ -70,7 +70,7 @@
             <p class="eyebrow">REGISTROS LOCAIS</p>
             <h2 id="user-list-heading">Lista de usuários</h2>
           </div>
-          <button class="button button-danger" type="button">
+          <button class="button button-danger" id="clear-users" type="button">
             Excluir todos
           </button>
         </div>
@@ -84,7 +84,7 @@
             type="search"
             placeholder="Pesquisar por nome ou e-mail"
           />
-          <button class="button button-dark" type="button">
+          <button class="button button-dark" type="submit">
             Pesquisar <span aria-hidden="true">⌕</span>
           </button>
         </form>
@@ -95,16 +95,6 @@
           aria-live="polite"
           aria-relevant="additions removals"
         ></ul>
-        <template id="user-list-item">
-          <li class="user-row">
-            <span data-user-name></span>
-            <span data-user-email></span>
-            <time data-user-date></time>
-            <button class="button button-danger" type="button">
-              Excluir usuário
-            </button>
-          </li>
-        </template>
       </section>
     </main>
 
@@ -118,5 +108,6 @@
         <a href="index.html">Início</a>
       </nav>
     </footer>
+    <script src="src/admin.js" defer></script>
   </body>
 </html>
